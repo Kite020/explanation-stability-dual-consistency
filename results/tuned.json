@@ -1,0 +1,129 @@
+{
+ "egat_core": {
+  "alpha": 0.5
+ },
+ "ours": {
+  "alpha": 2.0,
+  "beta": 0.2
+ },
+ "rule": "max worst-case SSIM among configs within 0.03 PGD-acc of family best",
+ "table": [
+  {
+   "clean": 0.9233333333333333,
+   "pgd": 0.6366666666666667,
+   "ssim_topk": 0.9402185082435608,
+   "ssim_l2": 0.9070355892181396,
+   "ssim_struct": 0.9236776828765869,
+   "ssim_worst": 0.905135452747345,
+   "tag": "egat_core_a0.5",
+   "family": "egat_core",
+   "alpha": 0.5,
+   "beta": 0.0,
+   "minutes": 1.7761737704277039
+  },
+  {
+   "clean": 0.8766666666666667,
+   "pgd": 0.48333333333333334,
+   "ssim_topk": 0.9886361360549927,
+   "ssim_l2": 0.9796406626701355,
+   "ssim_struct": 0.9848325252532959,
+   "ssim_worst": 0.978839635848999,
+   "tag": "egat_core_a2",
+   "family": "egat_core",
+   "alpha": 2.0,
+   "beta": 0.0,
+   "minutes": 1.7560819347699483
+  },
+  {
+   "clean": 0.8333333333333334,
+   "pgd": 0.37,
+   "ssim_topk": 0.9976832270622253,
+   "ssim_l2": 0.9961526989936829,
+   "ssim_struct": 0.997371256351471,
+   "ssim_worst": 0.9960773587226868,
+   "tag": "egat_core_a8",
+   "family": "egat_core",
+   "alpha": 8.0,
+   "beta": 0.0,
+   "minutes": 1.6968905250231425
+  },
+  {
+   "clean": 0.93,
+   "pgd": 0.6933333333333334,
+   "ssim_topk": 0.9159974455833435,
+   "ssim_l2": 0.8748538494110107,
+   "ssim_struct": 0.897132158279419,
+   "ssim_worst": 0.8721322417259216,
+   "tag": "ours_a2_b0.02",
+   "family": "ours",
+   "alpha": 2.0,
+   "beta": 0.02,
+   "minutes": 4.5034308155377705
+  },
+  {
+   "clean": 0.9233333333333333,
+   "pgd": 0.68,
+   "ssim_topk": 0.9457966089248657,
+   "ssim_l2": 0.9073483943939209,
+   "ssim_struct": 0.9254955053329468,
+   "ssim_worst": 0.9063221216201782,
+   "tag": "ours_a2_b0.2",
+   "family": "ours",
+   "alpha": 2.0,
+   "beta": 0.2,
+   "minutes": 6.497620244820912
+  },
+  {
+   "clean": 0.8366666666666667,
+   "pgd": 0.53,
+   "ssim_topk": 0.9936656951904297,
+   "ssim_l2": 0.9869491457939148,
+   "ssim_struct": 0.9910998940467834,
+   "ssim_worst": 0.9867948293685913,
+   "tag": "ours_a32_b0.02",
+   "family": "ours",
+   "alpha": 32.0,
+   "beta": 0.02,
+   "minutes": 6.3985298315684
+  },
+  {
+   "clean": 0.85,
+   "pgd": 0.53,
+   "ssim_topk": 0.9937034845352173,
+   "ssim_l2": 0.9870364665985107,
+   "ssim_struct": 0.9908919930458069,
+   "ssim_worst": 0.9867693185806274,
+   "tag": "ours_a32_b0.2",
+   "family": "ours",
+   "alpha": 32.0,
+   "beta": 0.2,
+   "minutes": 6.2040695707003275
+  },
+  {
+   "clean": 0.89,
+   "pgd": 0.63,
+   "ssim_topk": 0.9734527468681335,
+   "ssim_l2": 0.9516573548316956,
+   "ssim_struct": 0.9611891508102417,
+   "ssim_worst": 0.9503908157348633,
+   "tag": "ours_a8_b0.02",
+   "family": "ours",
+   "alpha": 8.0,
+   "beta": 0.02,
+   "minutes": 6.415703173478445
+  },
+  {
+   "clean": 0.89,
+   "pgd": 0.6033333333333334,
+   "ssim_topk": 0.9788222908973694,
+   "ssim_l2": 0.9583131074905396,
+   "ssim_struct": 0.9686123132705688,
+   "ssim_worst": 0.9578439593315125,
+   "tag": "ours_a8_b0.2",
+   "family": "ours",
+   "alpha": 8.0,
+   "beta": 0.2,
+   "minutes": 6.3836745897928875
+  }
+ ]
+}

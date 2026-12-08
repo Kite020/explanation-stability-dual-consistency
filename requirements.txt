@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+autograd        # NumPy reference implementation (git clone https://github.com/HIPS/autograd, set AUTOGRAD_SRC)
+scikit-image    # tests only
+pytest
+# PyTorch port (dualcons/): torch>=2.1, torchvision
