@@ -108,9 +108,9 @@ Ours is the best of the eight methods under all six explanation attacks. The pla
  
 | | |
 |---|---|
-| ![saliency grid](slides/figures/saliency_grid.png) | ![eps sweep](slides/figures/eps_sweep.png) |
+| ![saliency grid](docs/figures/fig_saliency_grid.png) | ![eps sweep](docs/figures/fig_eps_sweep.png) |
 | *Saliency maps, clean vs. attacked, three methods* | *Explanation similarity as the attack budget grows* |
-| ![curvature](slides/figures/curvature_bars.png) | ![trade-off](slides/figures/scatter_tradeoff.png) |
+| ![curvature](docs/figures/fig_curvature.png) | ![trade-off](docs/figures/fig_accuracy.png) |
 | *Mean top Hessian eigenvalue per method* | *Accuracy under attack vs. explanation stability* |
  
 More figures (faithfulness, ablation Pareto, attack heatmap, training curves) are in [`docs/figures/`](docs/figures/).
